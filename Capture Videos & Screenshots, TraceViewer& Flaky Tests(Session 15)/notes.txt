@@ -1,0 +1,27 @@
+Capture Videos, Screenshots & trace throught the code 
+----------------------------------------------
+
+python -m pytest -s ".\Capture Videos & Screenshots, TraceViewer& Flaky Tests(Session 15)\test_video_recording.py" --headed --browser firefox
+
+python -m pytest -s ".\Capture Videos & Screenshots, TraceViewer& Flaky Tests(Session 15)\test_screenshots.py" --headed --browser firefox
+
+python -m pytest -s ".\Capture Videos & Screenshots, TraceViewer& Flaky Tests(Session 15)\test_tracing.py" --headed --browser firefox
+playwright show-trace ".\Capture Videos & Screenshots, TraceViewer& Flaky Tests(Session 15)\traces\traces_20261129181403.zip"
+
+Auto retry (re-run)
+------------------
+
+to achieve Auto retry in playwright, we need to install additional plugin:
+* pip install pytest-rerunfailures
+
+Flaky tests - sometimes will fail/pass
+1) failed ---> passed ---> failed ---> passed (Flaky tests)
+
+pytest "Capture Videos & Screenshots, TraceViewer& Flaky Tests(Session 15)\test_flaky.py" --headed --reruns 3 --reruns-delay 2
+pytest "Capture Videos & Screenshots, TraceViewer& Flaky Tests(Session 15)\test_sample.py"
+
+
+to avoid writing code for recording Videos or screenshots, use pytest.ini file configuration
+to see the traces: https://trace.playwright.dev/
+
+
