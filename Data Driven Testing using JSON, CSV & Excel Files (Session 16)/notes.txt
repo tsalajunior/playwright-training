@@ -1,0 +1,14 @@
+DDT = Data Driven Test
+
+python -m pytest -s ".\Data Driven Testing using JSON, CSV & Excel Files (Session 16)\test_dd_items.py" --headed --browser firefox
+
+python -m pytest -s ".\Data Driven Testing using JSON, CSV & Excel Files (Session 16)\test_dd_login.py" --headed --browser firefox
+
+python -m pytest -s ".\Data Driven Testing using JSON, CSV & Excel Files (Session 16)\test_dd_login_json.py" --headed --browser firefox
+
+python -m pytest -s ".\Data Driven Testing using JSON, CSV & Excel Files (Session 16)\test_dd_login_csv.py" --headed --browser firefox
+
+python -m pytest -s ".\Data Driven Testing using JSON, CSV & Excel Files (Session 16)\test_dd_login_xlsx.py" --headed --browser firefox
+
+xlsx for web Testing
+json for API Testing

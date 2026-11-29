@@ -1,0 +1,23 @@
+[
+    {
+        "email": "justech.agency@gmail.com",
+        "password": "wxcvbnwx",
+        "validity": "valid"
+    },
+    {
+        "email": "        "validity": "valid"
+",
+        "password": "52722jujz",
+        "validity": "invalid"
+    },
+    {
+        "email": "eren@gmail.com",
+        "password": "aeiry5252",
+        "validity": "invalid"
+    },
+    {
+        "email": "",
+        "password": "",
+        "validity": "invalid"
+    }
+]
