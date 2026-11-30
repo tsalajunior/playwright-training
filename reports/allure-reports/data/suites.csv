@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8341","test_bing_search[firefox]","Reporting, How To Generate PyTest & Allure Reports (Session 17)","2026-11-30","failed","2026-11-30","","test_sample","",""
+"","2495","test_title[firefox]","Reporting, How To Generate PyTest & Allure Reports (Session 17)","2026-11-30","passed","2026-11-30","","test_sample","",""
+"","5820","test_url[firefox]","Reporting, How To Generate PyTest & Allure Reports (Session 17)","2026-11-30","passed","2026-11-30","","test_sample","",""
+"","3801","test_google_search[firefox]","Reporting, How To Generate PyTest & Allure Reports (Session 17)","2026-11-30","passed","2026-11-30","","test_sample","",""

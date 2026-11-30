@@ -1,0 +1,27 @@
+pytest-html reports
+-------------------
+* install the plugin: pip install pytest-html
+* configure pytest.ini
+* create sample tests
+* run the tests and generate report
+* attach screenshots on test failures (conftest.py)
+
+pytest "Reporting, How To Generate PyTest & Allure Reports (Session 17)\test_sample.py"
+
+python -m pytest -s ".\Reporting, How To Generate PyTest & Allure Reports (Session 17)\test_sample.py" --headed --browser firefox
+
+Allure reports
+-------------
+
+* install the plugin
+* install Allure Command-Line Tool (to view and generate reports) for Windows
+    - download the zip file from https://github.com/allure-framework/allure2/releases
+    - exrtract the folder and place it somewhere inside the disk
+    - copy the path of bin folder and add as new environment variable, then save
+* configure Allure in pytest.ini
+* create and run tests
+* generate and view the Allure report: 
+    - run time: allure serve "folder of results"
+    - permanent reports: allure generate reports/allure-results -o reports/allure-reports --clean
+* attach screenshots on test failures
+
